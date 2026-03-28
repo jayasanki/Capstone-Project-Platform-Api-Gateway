@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: api-gateway
+
+  config:
+    import: "configserver:http://config-server:9000"
+
+  cloud:
+    config:
+      uri: http://config-server:9000
+      fail-fast: true
